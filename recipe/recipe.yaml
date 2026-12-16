@@ -1,5 +1,5 @@
 context:
-  version: "12.1.0.12898"
+  version: "12.2.0.13188"
 
 package:
   name: sonar-scanner-msbuild
@@ -7,7 +7,7 @@ package:
 
 source:
   url: https://github.com/SonarSource/sonar-scanner-msbuild/archive/${{ version }}.tar.gz
-  sha256: f2abaedf39afebea58f59e5f1ea1e7dfb7893ff99695094c30622f253f3589e7
+  sha256: bfb387cd69a4bc67d5852e12755a66893ff09c02c8b1a45fe220511f7f88c90a
 
 build:
   number: 0
